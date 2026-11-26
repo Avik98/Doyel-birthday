@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff1f3">
+<meta name="description" content="A little birthday surprise for Doyel, made with love by Avik.">
+<title>For Doyel ♡</title>
+<style>
+:root{--rose:#bd536f;--deep:#71394b;--ink:#513943;--cream:#fff9f5;--pink:#fbe3e8;--line:#f0cbd3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(160deg,#fffaf7,#fff0f3 52%,#f8e8ef);color:var(--ink);font-family:Georgia,"Times New Roman",serif}
+button{font:inherit}.page{width:min(100%,760px);margin:auto;padding:0 17px 55px}
+.hero{min-height:92svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:55px 8px 45px;position:relative}
+.kicker{font:11px/1.5 Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#a76a7a}
+h1{font-size:clamp(48px,12vw,82px);line-height:.98;color:var(--rose);font-weight:normal;margin:18px 0 12px}
+.hero p{max-width:490px;font-size:18px;line-height:1.7;margin:10px auto 22px}
+.heart{font-size:34px;animation:beat 1.5s infinite}@keyframes beat{50%{transform:scale(1.18)}}
+.btn{border:0;border-radius:999px;background:var(--rose);color:white;padding:14px 23px;box-shadow:0 8px 22px #bd536f30;cursor:pointer}
+.btn:active{transform:scale(.98)}.tiny{font:12px Arial,sans-serif;color:#a87885;margin-top:15px}
+.float{position:absolute;color:#e6a6b6;opacity:.6;font-size:20px;pointer-events:none}.f1{top:16%;left:9%}.f2{right:8%;top:25%}.f3{bottom:13%;right:15%}
+section{margin:20px 0;background:#ffffffc9;border:1px solid var(--line);border-radius:25px;padding:27px 20px;box-shadow:0 12px 34px #84485c0c}
+h2{font-weight:normal;font-size:30px;color:var(--rose);text-align:center;margin:0 0 12px}
+.lead{text-align:center;font-size:16px;line-height:1.75;margin:0 auto 20px;max-width:560px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.photo{margin:0;overflow:hidden;border-radius:17px;background:#f7e2e7}
+.photo img{display:block;width:100%;height:100%;min-height:170px;max-height:330px;object-fit:cover}
+.photo:first-child{grid-column:span 2}.photo:first-child img{height:280px;max-height:54vw}
+.photo:nth-child(2) img{object-position:center 55%}.photo:nth-child(3) img{object-position:center 25%}
+.photo:nth-child(4) img{object-position:center 40%}.photo:nth-child(5) img{object-position:center 35%}
+.letter{background:#fffaf7;border-radius:17px;padding:21px 18px;line-height:1.85;font-size:16px;white-space:pre-line}
+.music{background:linear-gradient(135deg,#fff0f3,#fff9f5);border-radius:18px;padding:19px;text-align:center}
+.music .note{font-size:32px}.music p{font-size:15px;line-height:1.6}
+.secret{display:none;text-align:center;color:var(--deep);font-size:18px;line-height:1.7;margin:17px 0 0}
+footer{text-align:center;padding:28px 10px 10px;color:#a76a7a;font-style:italic;font-size:15px}
+@media(min-width:600px){.page{padding-left:24px;padding-right:24px}section{padding:34px}.gallery{gap:15px}.photo img{max-height:380px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;animation:none!important}}
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <span class="float f1">♡</span><span class="float f2">✦</span><span class="float f3">♡</span>
+    <div class="kicker">A little surprise, made just for you</div>
+    <div class="heart">💗</div>
+    <h1>Happy Birthday,<br>Doyel</h1>
+    <p>Some people make the world feel a little softer just by being in it. You're that person for me.</p>
+    <button class="btn" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">There's a little note for you ↓</button>
+    <div class="tiny">With all my love, Avik</div>
+  </header>
+
+  <section>
+    <h2>A few moments with you</h2>
+    <p class="lead">A handful of snapshots, and a thousand feelings behind them. Every picture holds a little piece of happiness.</p>
+    <div class="gallery">
+      <figure class="photo"><img src="assets/memory-1.jpg" alt="A happy selfie together" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/memory-2.jpg" alt="The two of us looking out at a misty view" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/memory-3.jpg" alt="Doyel smiling" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/memory-4.jpg" alt="A smiling photo together in the mountains" loading="lazy"></figure>
+      <figure class="photo"><img src="assets/memory-5.jpg" alt="A favourite selfie together" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section id="letter">
+    <h2>Just for you, Doyel 💌</h2>
+    <div class="letter">Happy birthday to the best gift life has ever given me! ❤️
+
+Enjoy your last birthday as a bachelor without me. 😭 Here's to growing older together, making countless memories, and choosing each other every single day.
+
+Grow old with me, Doyel. ❤️</div>
+  </section>
+
+  <section style="text-align:center">
+    <h2>One tiny promise 🫂</h2>
+    <p class="lead">A real-life hug is pending. No distance, no delay — it will be delivered in person, with interest.</p>
+    <button class="btn" onclick="document.getElementById('secret').style.display='block';this.textContent='You found it ❤️'">Tap for one last secret</button>
+    <p id="secret" class="secret">If I could make one birthday wish, it would be to be next to you right now. Until then, consider this the biggest virtual hug. ❤️</p>
+  </section>
+  <footer>Made with love, just for Doyel. ♡</footer>
+</main>
+</body>
+</html>
